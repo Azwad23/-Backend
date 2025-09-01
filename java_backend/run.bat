@@ -1,0 +1,3 @@
+@echo off
+echo Starting Book Exchange Spring Boot Application...
+mvn spring-boot:run
